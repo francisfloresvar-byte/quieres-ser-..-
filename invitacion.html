@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Propuesta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor-pantalla">
+        <div class="caja-elegante">
+            <div class="tapa-caja">
+                <h2>Los padrinos se eligen con el corazón... ❤️</h2>
+            </div>
+            <div class="interior-caja">
+                <div class="birrete">🎓</div>
+                <h3>¿Aceptas ser mi Madrina de Graduación?</h3>
+                
+                <div class="opciones-respuesta">
+                    <button class="btn-respuesta si" onclick="alert('¡Siiii! ¡Gracias por aceptar! 🥂🎉')">¡Sí, acepto! 🥂</button>
+                    <button class="btn-respuesta no" onmouseover="moverBoton(this)">No 😜</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function moverBoton(boton) {
+            const x = Math.random() * (window.innerWidth - boton.clientWidth);
+            const y = Math.random() * (window.innerHeight - boton.clientHeight);
+            boton.style.position = 'absolute';
+            boton.style.left = x + 'px';
+            boton.style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>
